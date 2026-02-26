@@ -1,0 +1,651 @@
+{"timestamp":"2026-02-26T20:40:52.737846200+00:00","level":"INFO","component":"system","message":"Agent initialized with secure Rust core."}
+{"timestamp":"2026-02-26T20:40:52.760772+00:00","level":"INFO","component":"vision","message":"Vision module started."}
+{"timestamp":"2026-02-26T20:40:52.761056+00:00","level":"INFO","component":"audio","message":"Audio module started."}
+{"timestamp":"2026-02-26T20:40:55.439255+00:00","level":"DEBUG","component":"perception_loop","message":"Tick 1 completed."}
+{"timestamp":"2026-02-26T20:40:56.440301800+00:00","level":"DEBUG","component":"perception_loop","message":"Tick 2 completed."}
+{"timestamp":"2026-02-26T20:40:57.441189400+00:00","level":"DEBUG","component":"perception_loop","message":"Tick 3 completed."}
+{"timestamp":"2026-02-26T20:40:57.556006600+00:00","level":"INFO","component":"system","message":"Agent gracefully shut down."}
+{"timestamp":"2026-02-26T20:47:02.219171900+00:00","level":"INFO","component":"system","message":"Agent initialized with secure Rust core."}
+{"timestamp":"2026-02-26T20:47:03.239649800+00:00","level":"INFO","component":"vision","message":"Vision module started."}
+{"timestamp":"2026-02-26T20:47:03.240235700+00:00","level":"INFO","component":"audio","message":"Audio module started."}
+{"timestamp":"2026-02-26T20:47:08.493125200+00:00","level":"INFO","component":"system","message":"Agent gracefully shut down."}
+{"timestamp":"2026-02-26T20:47:55.593530100+00:00","level":"INFO","component":"system","message":"Agent initialized with secure Rust core."}
+{"timestamp":"2026-02-26T20:47:55.634511800+00:00","level":"INFO","component":"vision","message":"Vision module started."}
+{"timestamp":"2026-02-26T20:47:55.634886900+00:00","level":"INFO","component":"audio","message":"Audio module started."}
+{"timestamp":"2026-02-26T20:47:56.777530+00:00","level":"DEBUG","component":"perception","message":"Tick 1: V-Entropy: 20.41, A-Energy: 1.00"}
+{"timestamp":"2026-02-26T20:47:57.817053700+00:00","level":"DEBUG","component":"perception","message":"Tick 2: V-Entropy: 21.15, A-Energy: 1.00"}
+{"timestamp":"2026-02-26T20:47:58.899107100+00:00","level":"DEBUG","component":"perception","message":"Tick 3: V-Entropy: 20.45, A-Energy: 1.00"}
+{"timestamp":"2026-02-26T20:47:59.997206400+00:00","level":"DEBUG","component":"perception","message":"Tick 4: V-Entropy: 24.80, A-Energy: 1.00"}
+{"timestamp":"2026-02-26T20:48:01.049010500+00:00","level":"DEBUG","component":"perception","message":"Tick 5: V-Entropy: 21.92, A-Energy: 1.00"}
+{"timestamp":"2026-02-26T20:48:01.051743100+00:00","level":"INFO","component":"system","message":"Agent gracefully shut down."}
+{"timestamp":"2026-02-26T20:50:52.527190300+00:00","level":"INFO","component":"system","message":"Agent initialized with secure Rust core."}
+{"timestamp":"2026-02-26T20:50:52.608396400+00:00","level":"INFO","component":"vision","message":"Vision module started."}
+{"timestamp":"2026-02-26T20:50:52.608956900+00:00","level":"INFO","component":"audio","message":"Audio module started."}
+{"timestamp":"2026-02-26T20:50:54.125174600+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139054124"}
+{"timestamp":"2026-02-26T20:50:54.125741300+00:00","level":"DEBUG","component":"perception","message":"Tick 1: V-Entropy: 19.67, A-Energy: 1.00"}
+{"timestamp":"2026-02-26T20:50:55.156957+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139055155"}
+{"timestamp":"2026-02-26T20:50:55.160965500+00:00","level":"DEBUG","component":"perception","message":"Tick 2: V-Entropy: 20.46, A-Energy: 1.00"}
+{"timestamp":"2026-02-26T20:50:56.249975200+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139056249"}
+{"timestamp":"2026-02-26T20:50:56.251334600+00:00","level":"DEBUG","component":"perception","message":"Tick 3: V-Entropy: 23.49, A-Energy: 1.00"}
+{"timestamp":"2026-02-26T20:50:57.306144200+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139057305"}
+{"timestamp":"2026-02-26T20:50:57.308283200+00:00","level":"DEBUG","component":"perception","message":"Tick 4: V-Entropy: 20.74, A-Energy: 1.00"}
+{"timestamp":"2026-02-26T20:50:58.482030900+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139058481"}
+{"timestamp":"2026-02-26T20:50:58.499969+00:00","level":"DEBUG","component":"perception","message":"Tick 5: V-Entropy: 20.39, A-Energy: 1.00"}
+{"timestamp":"2026-02-26T20:50:59.567411400+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9688"}
+{"timestamp":"2026-02-26T20:50:59.568277300+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139059567"}
+{"timestamp":"2026-02-26T20:50:59.568893400+00:00","level":"DEBUG","component":"perception","message":"Tick 6: V-Entropy: 20.83, A-Energy: 1.00"}
+{"timestamp":"2026-02-26T20:51:00.629299500+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9391"}
+{"timestamp":"2026-02-26T20:51:00.632876600+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139060626"}
+{"timestamp":"2026-02-26T20:51:00.634750100+00:00","level":"DEBUG","component":"perception","message":"Tick 7: V-Entropy: 20.15, A-Energy: 1.00"}
+{"timestamp":"2026-02-26T20:51:01.687502100+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9975"}
+{"timestamp":"2026-02-26T20:51:01.690359100+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139061687"}
+{"timestamp":"2026-02-26T20:51:01.758819200+00:00","level":"DEBUG","component":"perception","message":"Tick 8: V-Entropy: 20.48, A-Energy: 1.00"}
+{"timestamp":"2026-02-26T20:51:02.873027300+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9292"}
+{"timestamp":"2026-02-26T20:51:02.880800+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139062872"}
+{"timestamp":"2026-02-26T20:51:02.888019+00:00","level":"DEBUG","component":"perception","message":"Tick 9: V-Entropy: 20.49, A-Energy: 1.00"}
+{"timestamp":"2026-02-26T20:51:03.929263900+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139063928"}
+{"timestamp":"2026-02-26T20:51:03.953310400+00:00","level":"DEBUG","component":"perception","message":"Tick 10: V-Entropy: 21.01, A-Energy: 1.00"}
+{"timestamp":"2026-02-26T20:51:03.955097500+00:00","level":"INFO","component":"system","message":"Agent gracefully shut down."}
+{"timestamp":"2026-02-26T20:53:44.659843400+00:00","level":"INFO","component":"system","message":"Agent initialized with secure Rust core."}
+{"timestamp":"2026-02-26T20:53:44.698138700+00:00","level":"INFO","component":"system","message":"Cognitive layers 1-2 active."}
+{"timestamp":"2026-02-26T20:53:46.140096500+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.6117)"}
+{"timestamp":"2026-02-26T20:53:46.156841200+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139226139"}
+{"timestamp":"2026-02-26T20:53:47.201386100+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5217)"}
+{"timestamp":"2026-02-26T20:53:47.210036500+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139227200"}
+{"timestamp":"2026-02-26T20:53:48.286473300+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9026"}
+{"timestamp":"2026-02-26T20:53:48.287248100+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1249)"}
+{"timestamp":"2026-02-26T20:53:48.287998+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139228286"}
+{"timestamp":"2026-02-26T20:53:49.366933100+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5308)"}
+{"timestamp":"2026-02-26T20:53:49.375678200+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139229365"}
+{"timestamp":"2026-02-26T20:53:50.566733800+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9052"}
+{"timestamp":"2026-02-26T20:53:50.571407100+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1374)"}
+{"timestamp":"2026-02-26T20:53:50.620034400+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139230566"}
+{"timestamp":"2026-02-26T20:53:51.635021900+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9202"}
+{"timestamp":"2026-02-26T20:53:51.636865+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1846)"}
+{"timestamp":"2026-02-26T20:53:51.639794500+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139231634"}
+{"timestamp":"2026-02-26T20:53:52.705631+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.6689)"}
+{"timestamp":"2026-02-26T20:53:52.715594500+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139232705"}
+{"timestamp":"2026-02-26T20:53:53.765434900+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9007"}
+{"timestamp":"2026-02-26T20:53:53.769261500+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1874)"}
+{"timestamp":"2026-02-26T20:53:53.772888300+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139233764"}
+{"timestamp":"2026-02-26T20:53:54.784041300+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.4609)"}
+{"timestamp":"2026-02-26T20:53:54.784842+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139234783"}
+{"timestamp":"2026-02-26T20:53:55.790852600+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9787"}
+{"timestamp":"2026-02-26T20:53:55.791573700+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1540)"}
+{"timestamp":"2026-02-26T20:53:55.792309500+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139235790"}
+{"timestamp":"2026-02-26T20:53:55.792867400+00:00","level":"INFO","component":"system","message":"Agent gracefully shut down."}
+{"timestamp":"2026-02-26T20:55:34.585092500+00:00","level":"INFO","component":"system","message":"Agent initialized with secure Rust core."}
+{"timestamp":"2026-02-26T20:55:34.691046900+00:00","level":"INFO","component":"system","message":"Cognitive layers 1-3 active."}
+{"timestamp":"2026-02-26T20:55:35.886548400+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5413)"}
+{"timestamp":"2026-02-26T20:55:35.936240500+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139335884"}
+{"timestamp":"2026-02-26T20:55:36.984190400+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7728, RT=0.860"}
+{"timestamp":"2026-02-26T20:55:36.986811900+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5294)"}
+{"timestamp":"2026-02-26T20:55:36.988318+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139336980"}
+{"timestamp":"2026-02-26T20:55:38.037809+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7729, RT=0.870"}
+{"timestamp":"2026-02-26T20:55:38.040460+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9989"}
+{"timestamp":"2026-02-26T20:55:38.051758200+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1578)"}
+{"timestamp":"2026-02-26T20:55:38.109990200+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139338037"}
+{"timestamp":"2026-02-26T20:55:39.141968100+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6423, RT=0.880"}
+{"timestamp":"2026-02-26T20:55:39.145552100+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.8975"}
+{"timestamp":"2026-02-26T20:55:39.152830100+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.3229)"}
+{"timestamp":"2026-02-26T20:55:39.162425800+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139339141"}
+{"timestamp":"2026-02-26T20:55:40.282811600+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6521, RT=0.890"}
+{"timestamp":"2026-02-26T20:55:40.286054300+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9729"}
+{"timestamp":"2026-02-26T20:55:40.287758700+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1935)"}
+{"timestamp":"2026-02-26T20:55:40.289316800+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139340282"}
+{"timestamp":"2026-02-26T20:55:41.331877+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.5537, RT=0.900"}
+{"timestamp":"2026-02-26T20:55:41.334558900+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9245"}
+{"timestamp":"2026-02-26T20:55:41.339311700+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1171)"}
+{"timestamp":"2026-02-26T20:55:41.341204700+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139341331"}
+{"timestamp":"2026-02-26T20:55:42.379213500+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.8114, RT=0.910"}
+{"timestamp":"2026-02-26T20:55:42.381864900+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5654)"}
+{"timestamp":"2026-02-26T20:55:42.385019100+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139342379"}
+{"timestamp":"2026-02-26T20:55:43.473926100+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.8648, RT=0.920"}
+{"timestamp":"2026-02-26T20:55:43.478296100+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5407)"}
+{"timestamp":"2026-02-26T20:55:43.495094+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139343473"}
+{"timestamp":"2026-02-26T20:55:44.529494600+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6735, RT=0.930"}
+{"timestamp":"2026-02-26T20:55:44.530183100+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9711"}
+{"timestamp":"2026-02-26T20:55:44.530576700+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1345)"}
+{"timestamp":"2026-02-26T20:55:44.531096800+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139344529"}
+{"timestamp":"2026-02-26T20:55:45.537881500+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7434, RT=0.940"}
+{"timestamp":"2026-02-26T20:55:45.538905400+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.6315)"}
+{"timestamp":"2026-02-26T20:55:45.540764400+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139345537"}
+{"timestamp":"2026-02-26T20:55:46.550619400+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6411, RT=0.950"}
+{"timestamp":"2026-02-26T20:55:46.551324800+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5600)"}
+{"timestamp":"2026-02-26T20:55:46.551952100+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139346550"}
+{"timestamp":"2026-02-26T20:55:47.558034100+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.5791, RT=0.960"}
+{"timestamp":"2026-02-26T20:55:47.559481900+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9988"}
+{"timestamp":"2026-02-26T20:55:47.561109200+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1578)"}
+{"timestamp":"2026-02-26T20:55:47.562156500+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139347557"}
+{"timestamp":"2026-02-26T20:55:48.568457600+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.0621, RT=0.955"}
+{"timestamp":"2026-02-26T20:55:48.569165100+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9990"}
+{"timestamp":"2026-02-26T20:55:48.569721+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1578)"}
+{"timestamp":"2026-02-26T20:55:48.570381+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139348568"}
+{"timestamp":"2026-02-26T20:55:49.582572+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6377, RT=0.965"}
+{"timestamp":"2026-02-26T20:55:49.583608700+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5444)"}
+{"timestamp":"2026-02-26T20:55:49.584341500+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139349582"}
+{"timestamp":"2026-02-26T20:55:50.590159100+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6384, RT=0.975"}
+{"timestamp":"2026-02-26T20:55:50.590906+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9989"}
+{"timestamp":"2026-02-26T20:55:50.591479+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1578)"}
+{"timestamp":"2026-02-26T20:55:50.592140400+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139350590"}
+{"timestamp":"2026-02-26T20:55:50.592574200+00:00","level":"INFO","component":"system","message":"Agent gracefully shut down."}
+{"timestamp":"2026-02-26T20:57:10.764166400+00:00","level":"INFO","component":"system","message":"Agent initialized with secure Rust core."}
+{"timestamp":"2026-02-26T20:57:11.047510900+00:00","level":"INFO","component":"system","message":"Cognitive layers 1-4 active."}
+{"timestamp":"2026-02-26T20:57:12.766831400+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5108)"}
+{"timestamp":"2026-02-26T20:57:12.770229800+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139432766"}
+{"timestamp":"2026-02-26T20:57:13.836708+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7130, RT=0.860"}
+{"timestamp":"2026-02-26T20:57:13.838721500+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.8729"}
+{"timestamp":"2026-02-26T20:57:13.842236+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.2588)"}
+{"timestamp":"2026-02-26T20:57:13.848948900+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139433836"}
+{"timestamp":"2026-02-26T20:57:14.888301+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6389, RT=0.870"}
+{"timestamp":"2026-02-26T20:57:14.891367300+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.8980"}
+{"timestamp":"2026-02-26T20:57:14.901434400+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1056)"}
+{"timestamp":"2026-02-26T20:57:14.910261500+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139434888"}
+{"timestamp":"2026-02-26T20:57:16.010211600+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.5264, RT=0.880"}
+{"timestamp":"2026-02-26T20:57:16.011479900+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9307"}
+{"timestamp":"2026-02-26T20:57:16.015531800+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1364)"}
+{"timestamp":"2026-02-26T20:57:16.016610900+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139436009"}
+{"timestamp":"2026-02-26T20:57:17.070493400+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6712, RT=0.890"}
+{"timestamp":"2026-02-26T20:57:17.080265100+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.4722)"}
+{"timestamp":"2026-02-26T20:57:17.087728+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139437070"}
+{"timestamp":"2026-02-26T20:57:18.119207100+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.8019, RT=0.900"}
+{"timestamp":"2026-02-26T20:57:18.119902800+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9408"}
+{"timestamp":"2026-02-26T20:57:18.120348200+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1262)"}
+{"timestamp":"2026-02-26T20:57:18.120882500+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139438119"}
+{"timestamp":"2026-02-26T20:57:19.126476400+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7974, RT=0.910"}
+{"timestamp":"2026-02-26T20:57:19.127190800+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.6826)"}
+{"timestamp":"2026-02-26T20:57:19.127862700+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139439126"}
+{"timestamp":"2026-02-26T20:57:20.136722600+00:00","level":"INFO","component":"analytics","message":"Trend detected: V-Grad=0.71, A-Grad=-0.00"}
+{"timestamp":"2026-02-26T20:57:20.137274200+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7877, RT=0.920"}
+{"timestamp":"2026-02-26T20:57:20.138167400+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9285"}
+{"timestamp":"2026-02-26T20:57:20.139347800+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1828)"}
+{"timestamp":"2026-02-26T20:57:20.141361200+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139440136"}
+{"timestamp":"2026-02-26T20:57:21.147743600+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.5312, RT=0.930"}
+{"timestamp":"2026-02-26T20:57:21.148528300+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9369"}
+{"timestamp":"2026-02-26T20:57:21.149090200+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1777)"}
+{"timestamp":"2026-02-26T20:57:21.149791500+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139441147"}
+{"timestamp":"2026-02-26T20:57:22.157911200+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6494, RT=0.940"}
+{"timestamp":"2026-02-26T20:57:22.158604+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9717"}
+{"timestamp":"2026-02-26T20:57:22.159209300+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1578)"}
+{"timestamp":"2026-02-26T20:57:22.159904700+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139442157"}
+{"timestamp":"2026-02-26T20:57:23.187057200+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6046, RT=0.950"}
+{"timestamp":"2026-02-26T20:57:23.188573200+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5431)"}
+{"timestamp":"2026-02-26T20:57:23.189274200+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139443166"}
+{"timestamp":"2026-02-26T20:57:24.196266100+00:00","level":"INFO","component":"analytics","message":"Trend detected: V-Grad=-0.56, A-Grad=0.00"}
+{"timestamp":"2026-02-26T20:57:24.197112800+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6037, RT=0.960"}
+{"timestamp":"2026-02-26T20:57:24.197787800+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9988"}
+{"timestamp":"2026-02-26T20:57:24.198598500+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1578)"}
+{"timestamp":"2026-02-26T20:57:24.199444100+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139444196"}
+{"timestamp":"2026-02-26T20:57:25.205961700+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5527)"}
+{"timestamp":"2026-02-26T20:57:25.207685300+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139445205"}
+{"timestamp":"2026-02-26T20:57:26.215091900+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.8272, RT=0.970"}
+{"timestamp":"2026-02-26T20:57:26.215823+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5884)"}
+{"timestamp":"2026-02-26T20:57:26.216797500+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139446214"}
+{"timestamp":"2026-02-26T20:57:27.222725900+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7209, RT=0.980"}
+{"timestamp":"2026-02-26T20:57:27.223515800+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5631)"}
+{"timestamp":"2026-02-26T20:57:27.224396300+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139447222"}
+{"timestamp":"2026-02-26T20:57:28.231193700+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6978, RT=0.980"}
+{"timestamp":"2026-02-26T20:57:28.232010300+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5067)"}
+{"timestamp":"2026-02-26T20:57:28.232782100+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139448231"}
+{"timestamp":"2026-02-26T20:57:29.239075100+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.5639, RT=0.980"}
+{"timestamp":"2026-02-26T20:57:29.239947400+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9988"}
+{"timestamp":"2026-02-26T20:57:29.240497+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1578)"}
+{"timestamp":"2026-02-26T20:57:29.241035900+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139449238"}
+{"timestamp":"2026-02-26T20:57:30.247991200+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6867, RT=0.980"}
+{"timestamp":"2026-02-26T20:57:30.248712400+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.4859)"}
+{"timestamp":"2026-02-26T20:57:30.249416500+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139450247"}
+{"timestamp":"2026-02-26T20:57:31.255686900+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6530, RT=0.980"}
+{"timestamp":"2026-02-26T20:57:31.256366+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9962"}
+{"timestamp":"2026-02-26T20:57:31.256860300+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1227)"}
+{"timestamp":"2026-02-26T20:57:31.257489+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139451255"}
+{"timestamp":"2026-02-26T20:57:32.263324100+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6677, RT=0.980"}
+{"timestamp":"2026-02-26T20:57:32.265310+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.6627)"}
+{"timestamp":"2026-02-26T20:57:32.266076500+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772139452262"}
+{"timestamp":"2026-02-26T20:57:32.266470100+00:00","level":"INFO","component":"system","message":"Agent gracefully shut down."}
+{"timestamp":"2026-02-26T21:07:02.853583800+00:00","level":"INFO","component":"system","message":"Agent initialized with secure Rust core."}
+{"timestamp":"2026-02-26T21:07:02.893077700+00:00","level":"INFO","component":"system","message":"Cognitive layers 1-5 active."}
+{"timestamp":"2026-02-26T21:07:04.011033200+00:00","level":"CRITICAL","component":"protection","message":"Integrity violation detected for key: tick_0_feat_hash"}
+{"timestamp":"2026-02-26T21:07:04.042600400+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.6920)"}
+{"timestamp":"2026-02-26T21:07:04.043254+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140024010"}
+{"timestamp":"2026-02-26T21:07:05.049548900+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7649, RT=0.860"}
+{"timestamp":"2026-02-26T21:07:05.050922+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5061)"}
+{"timestamp":"2026-02-26T21:07:05.051823900+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140025049"}
+{"timestamp":"2026-02-26T21:07:06.059637800+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7918, RT=0.870"}
+{"timestamp":"2026-02-26T21:07:06.060294300+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.8751"}
+{"timestamp":"2026-02-26T21:07:06.061073900+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.0869)"}
+{"timestamp":"2026-02-26T21:07:06.061763600+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140026059"}
+{"timestamp":"2026-02-26T21:07:07.069181800+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.5275, RT=0.880"}
+{"timestamp":"2026-02-26T21:07:07.069727700+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9304"}
+{"timestamp":"2026-02-26T21:07:07.070483500+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1468)"}
+{"timestamp":"2026-02-26T21:07:07.071477400+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140027069"}
+{"timestamp":"2026-02-26T21:07:08.083388400+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6702, RT=0.890"}
+{"timestamp":"2026-02-26T21:07:08.084078+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9106"}
+{"timestamp":"2026-02-26T21:07:08.084974600+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1615)"}
+{"timestamp":"2026-02-26T21:07:08.085915500+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140028083"}
+{"timestamp":"2026-02-26T21:07:09.097853800+00:00","level":"INFO","component":"analytics","message":"Trend detected: V-Grad=-0.59, A-Grad=0.00"}
+{"timestamp":"2026-02-26T21:07:09.098668200+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.5638, RT=0.900"}
+{"timestamp":"2026-02-26T21:07:09.099650900+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9338"}
+{"timestamp":"2026-02-26T21:07:09.100426100+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1466)"}
+{"timestamp":"2026-02-26T21:07:09.101410+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140029097"}
+{"timestamp":"2026-02-26T21:07:10.113393600+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7038, RT=0.910"}
+{"timestamp":"2026-02-26T21:07:10.114558700+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9131"}
+{"timestamp":"2026-02-26T21:07:10.115322400+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.3336)"}
+{"timestamp":"2026-02-26T21:07:10.116246600+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140030113"}
+{"timestamp":"2026-02-26T21:07:11.127481100+00:00","level":"INFO","component":"analytics","message":"Trend detected: V-Grad=0.70, A-Grad=0.00"}
+{"timestamp":"2026-02-26T21:07:11.128357500+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6896, RT=0.920"}
+{"timestamp":"2026-02-26T21:07:11.129529300+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5157)"}
+{"timestamp":"2026-02-26T21:07:11.130483800+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140031127"}
+{"timestamp":"2026-02-26T21:07:12.154942+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7122, RT=0.930"}
+{"timestamp":"2026-02-26T21:07:12.155471100+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5120)"}
+{"timestamp":"2026-02-26T21:07:12.156030800+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140032154"}
+{"timestamp":"2026-02-26T21:07:13.162546200+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.8110, RT=0.940"}
+{"timestamp":"2026-02-26T21:07:13.163083600+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9724"}
+{"timestamp":"2026-02-26T21:07:13.163519400+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1578)"}
+{"timestamp":"2026-02-26T21:07:13.164157200+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140033162"}
+{"timestamp":"2026-02-26T21:07:14.169952+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7664, RT=0.950"}
+{"timestamp":"2026-02-26T21:07:14.170482+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5031)"}
+{"timestamp":"2026-02-26T21:07:14.170993800+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140034169"}
+{"timestamp":"2026-02-26T21:07:15.177431200+00:00","level":"INFO","component":"analytics","message":"Trend detected: V-Grad=-0.66, A-Grad=-0.00"}
+{"timestamp":"2026-02-26T21:07:15.177911800+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7583, RT=0.960"}
+{"timestamp":"2026-02-26T21:07:15.178422200+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9956"}
+{"timestamp":"2026-02-26T21:07:15.178873+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1405)"}
+{"timestamp":"2026-02-26T21:07:15.179488700+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140035177"}
+{"timestamp":"2026-02-26T21:07:16.185373300+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7412, RT=0.970"}
+{"timestamp":"2026-02-26T21:07:16.186038800+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.6802)"}
+{"timestamp":"2026-02-26T21:07:16.186625900+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140036185"}
+{"timestamp":"2026-02-26T21:07:17.192994900+00:00","level":"INFO","component":"analytics","message":"Trend detected: V-Grad=0.67, A-Grad=0.00"}
+{"timestamp":"2026-02-26T21:07:17.200475500+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7255, RT=0.980"}
+{"timestamp":"2026-02-26T21:07:17.200870700+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9865"}
+{"timestamp":"2026-02-26T21:07:17.201250200+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1831)"}
+{"timestamp":"2026-02-26T21:07:17.201714200+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140037192"}
+{"timestamp":"2026-02-26T21:07:18.208882300+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9988"}
+{"timestamp":"2026-02-26T21:07:18.209481100+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1578)"}
+{"timestamp":"2026-02-26T21:07:18.210164600+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140038208"}
+{"timestamp":"2026-02-26T21:07:19.216821100+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5239)"}
+{"timestamp":"2026-02-26T21:07:19.217753800+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140039216"}
+{"timestamp":"2026-02-26T21:07:20.226392600+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.5992, RT=0.980"}
+{"timestamp":"2026-02-26T21:07:20.227129900+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.4709)"}
+{"timestamp":"2026-02-26T21:07:20.227855100+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140040226"}
+{"timestamp":"2026-02-26T21:07:21.233619300+00:00","level":"INFO","component":"analytics","message":"Trend detected: V-Grad=-0.84, A-Grad=-0.00"}
+{"timestamp":"2026-02-26T21:07:21.234102200+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.9084, RT=0.980"}
+{"timestamp":"2026-02-26T21:07:21.234602600+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5164)"}
+{"timestamp":"2026-02-26T21:07:21.235114800+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140041233"}
+{"timestamp":"2026-02-26T21:07:22.247611400+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.8572, RT=0.980"}
+{"timestamp":"2026-02-26T21:07:22.248911+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.6635)"}
+{"timestamp":"2026-02-26T21:07:22.250027400+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140042247"}
+{"timestamp":"2026-02-26T21:07:23.260882200+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6481, RT=0.980"}
+{"timestamp":"2026-02-26T21:07:23.261776400+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.6482)"}
+{"timestamp":"2026-02-26T21:07:23.262575100+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140043260"}
+{"timestamp":"2026-02-26T21:07:23.262945200+00:00","level":"INFO","component":"system","message":"Agent gracefully shut down."}
+{"timestamp":"2026-02-26T21:09:07.612392300+00:00","level":"INFO","component":"system","message":"Agent initialized with secure Rust core."}
+{"timestamp":"2026-02-26T21:09:07.657206100+00:00","level":"INFO","component":"system","message":"Cognitive stack (Layers 1-6) online."}
+{"timestamp":"2026-02-26T21:09:08.756989200+00:00","level":"CRITICAL","component":"protection","message":"Integrity violation detected for key: tick_0_feat_hash"}
+{"timestamp":"2026-02-26T21:09:08.757667100+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5413)"}
+{"timestamp":"2026-02-26T21:09:08.758002600+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:09:08.758630100+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140148756"}
+{"timestamp":"2026-02-26T21:09:09.769677+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7043, RT=0.860"}
+{"timestamp":"2026-02-26T21:09:09.770656400+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.8760"}
+{"timestamp":"2026-02-26T21:09:09.771491300+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.3277)"}
+{"timestamp":"2026-02-26T21:09:09.771964200+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:09:09.831006800+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140149769"}
+{"timestamp":"2026-02-26T21:09:10.841938800+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7472, RT=0.870"}
+{"timestamp":"2026-02-26T21:09:10.842909800+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5963)"}
+{"timestamp":"2026-02-26T21:09:10.843478800+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:09:10.844578800+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140150841"}
+{"timestamp":"2026-02-26T21:09:11.854134200+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7762, RT=0.880"}
+{"timestamp":"2026-02-26T21:09:11.854562700+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9670"}
+{"timestamp":"2026-02-26T21:09:11.855069+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1550)"}
+{"timestamp":"2026-02-26T21:09:11.855386900+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:09:11.855895900+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140151854"}
+{"timestamp":"2026-02-26T21:09:12.864004400+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7625, RT=0.890"}
+{"timestamp":"2026-02-26T21:09:12.864594700+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.8910"}
+{"timestamp":"2026-02-26T21:09:12.865323100+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.0786)"}
+{"timestamp":"2026-02-26T21:09:12.865897500+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:09:12.866822900+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140152863"}
+{"timestamp":"2026-02-26T21:09:13.878034600+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.5791, RT=0.900"}
+{"timestamp":"2026-02-26T21:09:13.879086700+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9691"}
+{"timestamp":"2026-02-26T21:09:13.880135600+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1296)"}
+{"timestamp":"2026-02-26T21:09:13.880619100+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:09:13.881794+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140153877"}
+{"timestamp":"2026-02-26T21:09:14.891470300+00:00","level":"INFO","component":"analytics","message":"Trend detected: V-Grad=-0.57, A-Grad=-0.00"}
+{"timestamp":"2026-02-26T21:09:14.891935600+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9988"}
+{"timestamp":"2026-02-26T21:09:14.892386900+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1578)"}
+{"timestamp":"2026-02-26T21:09:14.892623900+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:09:14.893320900+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140154891"}
+{"timestamp":"2026-02-26T21:09:15.902348+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6647, RT=0.910"}
+{"timestamp":"2026-02-26T21:09:15.902805400+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9118"}
+{"timestamp":"2026-02-26T21:09:15.903239500+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.2817)"}
+{"timestamp":"2026-02-26T21:09:15.903490200+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:09:15.904225800+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140155902"}
+{"timestamp":"2026-02-26T21:09:16.914717100+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7233, RT=0.920"}
+{"timestamp":"2026-02-26T21:09:16.915757600+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5360)"}
+{"timestamp":"2026-02-26T21:09:16.916265100+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:09:16.917395+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140156914"}
+{"timestamp":"2026-02-26T21:09:17.926606100+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9404"}
+{"timestamp":"2026-02-26T21:09:17.927228900+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1763)"}
+{"timestamp":"2026-02-26T21:09:17.927491300+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:09:17.928175200+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140157926"}
+{"timestamp":"2026-02-26T21:09:18.940362100+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7171, RT=0.930"}
+{"timestamp":"2026-02-26T21:09:18.941529+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9390"}
+{"timestamp":"2026-02-26T21:09:18.942464700+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1094)"}
+{"timestamp":"2026-02-26T21:09:18.942970900+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:09:18.944118700+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140158940"}
+{"timestamp":"2026-02-26T21:09:19.956118400+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7219, RT=0.940"}
+{"timestamp":"2026-02-26T21:09:19.957453400+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5680)"}
+{"timestamp":"2026-02-26T21:09:19.958068100+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:09:19.959025300+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140159955"}
+{"timestamp":"2026-02-26T21:09:20.969052300+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7597, RT=0.950"}
+{"timestamp":"2026-02-26T21:09:20.969729500+00:00","level":"INFO","component":"memory","message":"Recalled state with similarity 0.9694"}
+{"timestamp":"2026-02-26T21:09:20.970428100+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1277)"}
+{"timestamp":"2026-02-26T21:09:20.970844900+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:09:20.971834100+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140160968"}
+{"timestamp":"2026-02-26T21:09:21.983923100+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6966, RT=0.960"}
+{"timestamp":"2026-02-26T21:09:21.984907500+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.6773)"}
+{"timestamp":"2026-02-26T21:09:21.985430200+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:09:21.986613700+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140161983"}
+{"timestamp":"2026-02-26T21:09:22.994056600+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.8052, RT=0.970"}
+{"timestamp":"2026-02-26T21:09:22.994664100+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5131)"}
+{"timestamp":"2026-02-26T21:09:22.994934400+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:09:22.995909700+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140162993"}
+{"timestamp":"2026-02-26T21:09:24.004633100+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7764, RT=0.980"}
+{"timestamp":"2026-02-26T21:09:24.005380100+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5506)"}
+{"timestamp":"2026-02-26T21:09:24.005628100+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:09:24.006318100+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140164004"}
+{"timestamp":"2026-02-26T21:09:25.014754300+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7018, RT=0.980"}
+{"timestamp":"2026-02-26T21:09:25.015375+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5186)"}
+{"timestamp":"2026-02-26T21:09:25.015705+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:09:25.016312700+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140165014"}
+{"timestamp":"2026-02-26T21:09:26.022543400+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6211, RT=0.980"}
+{"timestamp":"2026-02-26T21:09:26.023318200+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5049)"}
+{"timestamp":"2026-02-26T21:09:26.023566700+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:09:26.024237300+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140166022"}
+{"timestamp":"2026-02-26T21:09:27.036235700+00:00","level":"INFO","component":"analytics","message":"Trend detected: V-Grad=-0.69, A-Grad=0.00"}
+{"timestamp":"2026-02-26T21:09:27.036869+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7634, RT=0.980"}
+{"timestamp":"2026-02-26T21:09:27.037712300+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5266)"}
+{"timestamp":"2026-02-26T21:09:27.038535500+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:09:27.039938500+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140167035"}
+{"timestamp":"2026-02-26T21:09:28.051673600+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7104, RT=0.980"}
+{"timestamp":"2026-02-26T21:09:28.052726300+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.6710)"}
+{"timestamp":"2026-02-26T21:09:28.053241700+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:09:28.054236200+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772140168051"}
+{"timestamp":"2026-02-26T21:09:28.054711700+00:00","level":"INFO","component":"system","message":"Agent gracefully shut down."}
+{"timestamp":"2026-02-26T21:54:15.689597400+00:00","level":"INFO","component":"system","message":"Agent initialized with secure Rust core."}
+{"timestamp":"2026-02-26T21:54:18.290829600+00:00","level":"INFO","component":"system","message":"Cognitive stack (Layers 1-6) online."}
+{"timestamp":"2026-02-26T21:54:22.651258500+00:00","level":"CRITICAL","component":"protection","message":"Integrity violation detected for key: tick_0_feat_hash"}
+{"timestamp":"2026-02-26T21:54:22.665915600+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5181)"}
+{"timestamp":"2026-02-26T21:54:22.666296200+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:54:22.667048900+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772142862651"}
+{"timestamp":"2026-02-26T21:54:23.673729800+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.8123, RT=0.860"}
+{"timestamp":"2026-02-26T21:54:23.750889600+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5488)"}
+{"timestamp":"2026-02-26T21:54:23.751237100+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:54:23.751799500+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772142863673"}
+{"timestamp":"2026-02-26T21:54:24.757493+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6684, RT=0.870"}
+{"timestamp":"2026-02-26T21:54:24.781016800+00:00","level":"INFO","component":"memory","message":"Vectorized recall success: sim=0.8959"}
+{"timestamp":"2026-02-26T21:54:24.781480200+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1578)"}
+{"timestamp":"2026-02-26T21:54:24.781689100+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:54:24.782346200+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772142864757"}
+{"timestamp":"2026-02-26T21:54:25.788551+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6608, RT=0.880"}
+{"timestamp":"2026-02-26T21:54:25.789113900+00:00","level":"INFO","component":"memory","message":"Vectorized recall success: sim=0.9560"}
+{"timestamp":"2026-02-26T21:54:25.789587400+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1292)"}
+{"timestamp":"2026-02-26T21:54:25.790241+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:54:25.791023300+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772142865788"}
+{"timestamp":"2026-02-26T21:54:26.796635+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6426, RT=0.890"}
+{"timestamp":"2026-02-26T21:54:26.797215800+00:00","level":"INFO","component":"memory","message":"Vectorized recall success: sim=0.8976"}
+{"timestamp":"2026-02-26T21:54:26.797741600+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1294)"}
+{"timestamp":"2026-02-26T21:54:26.798074+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:54:26.798699+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772142866796"}
+{"timestamp":"2026-02-26T21:54:27.804700800+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6401, RT=0.900"}
+{"timestamp":"2026-02-26T21:54:27.805266700+00:00","level":"INFO","component":"memory","message":"Vectorized recall success: sim=0.9990"}
+{"timestamp":"2026-02-26T21:54:27.805741200+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1578)"}
+{"timestamp":"2026-02-26T21:54:27.805988600+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:54:27.806700100+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772142867804"}
+{"timestamp":"2026-02-26T21:54:28.812644900+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6301, RT=0.910"}
+{"timestamp":"2026-02-26T21:54:28.813319200+00:00","level":"INFO","component":"memory","message":"Vectorized recall success: sim=0.9119"}
+{"timestamp":"2026-02-26T21:54:28.813831200+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1227)"}
+{"timestamp":"2026-02-26T21:54:28.814154800+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:54:28.814757900+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772142868812"}
+{"timestamp":"2026-02-26T21:54:29.820626200+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.8621, RT=0.920"}
+{"timestamp":"2026-02-26T21:54:29.821298+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.6818)"}
+{"timestamp":"2026-02-26T21:54:29.821666300+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:54:29.822357100+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772142869820"}
+{"timestamp":"2026-02-26T21:54:30.828149200+00:00","level":"INFO","component":"analytics","message":"Trend detected: V-Grad=0.64, A-Grad=0.00"}
+{"timestamp":"2026-02-26T21:54:30.950247600+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6171, RT=0.930"}
+{"timestamp":"2026-02-26T21:54:30.950738900+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.6971)"}
+{"timestamp":"2026-02-26T21:54:30.951325400+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:54:30.951832800+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772142870827"}
+{"timestamp":"2026-02-26T21:54:31.957393200+00:00","level":"INFO","component":"analytics","message":"Trend detected: V-Grad=0.70, A-Grad=0.00"}
+{"timestamp":"2026-02-26T21:54:31.957850900+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.5571, RT=0.940"}
+{"timestamp":"2026-02-26T21:54:31.958381100+00:00","level":"INFO","component":"memory","message":"Vectorized recall success: sim=0.9991"}
+{"timestamp":"2026-02-26T21:54:31.958804700+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1578)"}
+{"timestamp":"2026-02-26T21:54:31.959047900+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:54:31.959540400+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772142871957"}
+{"timestamp":"2026-02-26T21:54:32.965950100+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7123, RT=0.950"}
+{"timestamp":"2026-02-26T21:54:32.966726500+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5998)"}
+{"timestamp":"2026-02-26T21:54:32.967123600+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:54:32.967942+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772142872965"}
+{"timestamp":"2026-02-26T21:54:33.974074900+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6096, RT=0.960"}
+{"timestamp":"2026-02-26T21:54:33.974619900+00:00","level":"INFO","component":"memory","message":"Vectorized recall success: sim=0.9631"}
+{"timestamp":"2026-02-26T21:54:33.975012+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1763)"}
+{"timestamp":"2026-02-26T21:54:33.975274800+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:54:33.975777400+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772142873973"}
+{"timestamp":"2026-02-26T21:54:34.985750+00:00","level":"INFO","component":"analytics","message":"Trend detected: V-Grad=-0.51, A-Grad=-0.00"}
+{"timestamp":"2026-02-26T21:54:35.270955500+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7332, RT=0.970"}
+{"timestamp":"2026-02-26T21:54:35.272400800+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5074)"}
+{"timestamp":"2026-02-26T21:54:35.273096100+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:54:35.274330600+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772142874985"}
+{"timestamp":"2026-02-26T21:54:36.283692900+00:00","level":"INFO","component":"analytics","message":"Trend detected: V-Grad=-0.76, A-Grad=0.00"}
+{"timestamp":"2026-02-26T21:54:36.284084600+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.8107, RT=0.980"}
+{"timestamp":"2026-02-26T21:54:36.284655+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.6263)"}
+{"timestamp":"2026-02-26T21:54:36.284925700+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:54:36.285526600+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772142876283"}
+{"timestamp":"2026-02-26T21:54:37.293744200+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7256, RT=0.980"}
+{"timestamp":"2026-02-26T21:54:37.294242600+00:00","level":"INFO","component":"memory","message":"Vectorized recall success: sim=0.9990"}
+{"timestamp":"2026-02-26T21:54:37.294742900+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1578)"}
+{"timestamp":"2026-02-26T21:54:37.294990200+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:54:37.295851900+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772142877293"}
+{"timestamp":"2026-02-26T21:54:38.304620300+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6327, RT=0.980"}
+{"timestamp":"2026-02-26T21:54:38.305430400+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5418)"}
+{"timestamp":"2026-02-26T21:54:38.305699900+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:54:38.306583800+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772142878304"}
+{"timestamp":"2026-02-26T21:54:39.317634400+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6661, RT=0.980"}
+{"timestamp":"2026-02-26T21:54:39.319830200+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5002)"}
+{"timestamp":"2026-02-26T21:54:39.320352+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:54:39.321407200+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772142879317"}
+{"timestamp":"2026-02-26T21:54:40.327492500+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7211, RT=0.980"}
+{"timestamp":"2026-02-26T21:54:40.328454400+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5221)"}
+{"timestamp":"2026-02-26T21:54:40.328984100+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:54:40.329664+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772142880327"}
+{"timestamp":"2026-02-26T21:54:41.336122600+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7972, RT=0.980"}
+{"timestamp":"2026-02-26T21:54:41.336656700+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5237)"}
+{"timestamp":"2026-02-26T21:54:41.337768800+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:54:41.338571800+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772142881335"}
+{"timestamp":"2026-02-26T21:54:42.344482700+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7384, RT=0.980"}
+{"timestamp":"2026-02-26T21:54:42.345622200+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.6937)"}
+{"timestamp":"2026-02-26T21:54:42.346052100+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:54:42.346789+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772142882344"}
+{"timestamp":"2026-02-26T21:54:42.347018700+00:00","level":"INFO","component":"system","message":"Agent gracefully shut down."}
+{"timestamp":"2026-02-26T21:58:39.321372200+00:00","level":"INFO","component":"system","message":"Agent initialized with secure Rust core."}
+{"timestamp":"2026-02-26T21:58:39.540183200+00:00","level":"INFO","component":"system","message":"Cognitive stack (Layers 1-6) online."}
+{"timestamp":"2026-02-26T21:58:41.013090200+00:00","level":"CRITICAL","component":"protection","message":"Integrity violation detected for key: tick_0_feat_hash"}
+{"timestamp":"2026-02-26T21:58:41.013690300+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5365)"}
+{"timestamp":"2026-02-26T21:58:41.013916400+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:58:41.014447200+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143121013"}
+{"timestamp":"2026-02-26T21:58:42.021690700+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6553, RT=0.860"}
+{"timestamp":"2026-02-26T21:58:42.022251300+00:00","level":"INFO","component":"memory","message":"Vectorized recall success: sim=0.8926"}
+{"timestamp":"2026-02-26T21:58:42.022752500+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1251)"}
+{"timestamp":"2026-02-26T21:58:42.023100800+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:58:42.023763+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143122021"}
+{"timestamp":"2026-02-26T21:58:43.029882100+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7271, RT=0.870"}
+{"timestamp":"2026-02-26T21:58:43.030598+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.4945)"}
+{"timestamp":"2026-02-26T21:58:43.030898+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:58:43.031575600+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143123029"}
+{"timestamp":"2026-02-26T21:58:44.037966500+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6754, RT=0.880"}
+{"timestamp":"2026-02-26T21:58:44.038877300+00:00","level":"INFO","component":"memory","message":"Vectorized recall success: sim=0.8860"}
+{"timestamp":"2026-02-26T21:58:44.039403400+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1378)"}
+{"timestamp":"2026-02-26T21:58:44.039859400+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:58:44.040596400+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143124037"}
+{"timestamp":"2026-02-26T21:58:45.046993100+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6893, RT=0.890"}
+{"timestamp":"2026-02-26T21:58:45.047796+00:00","level":"INFO","component":"memory","message":"Vectorized recall success: sim=0.9600"}
+{"timestamp":"2026-02-26T21:58:45.048391300+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1399)"}
+{"timestamp":"2026-02-26T21:58:45.048635900+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:58:45.049255900+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143125046"}
+{"timestamp":"2026-02-26T21:58:46.055150200+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.8154, RT=0.900"}
+{"timestamp":"2026-02-26T21:58:46.055869300+00:00","level":"INFO","component":"memory","message":"Vectorized recall success: sim=0.9175"}
+{"timestamp":"2026-02-26T21:58:46.056412800+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1660)"}
+{"timestamp":"2026-02-26T21:58:46.056712400+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:58:46.057303100+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143126054"}
+{"timestamp":"2026-02-26T21:58:47.063161800+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7325, RT=0.910"}
+{"timestamp":"2026-02-26T21:58:47.063964900+00:00","level":"INFO","component":"memory","message":"Vectorized recall success: sim=0.9977"}
+{"timestamp":"2026-02-26T21:58:47.064584300+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1374)"}
+{"timestamp":"2026-02-26T21:58:47.065329500+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:58:47.066029+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143127063"}
+{"timestamp":"2026-02-26T21:58:48.072047500+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7958, RT=0.920"}
+{"timestamp":"2026-02-26T21:58:48.072870800+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5000)"}
+{"timestamp":"2026-02-26T21:58:48.073193600+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:58:48.073881200+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143128071"}
+{"timestamp":"2026-02-26T21:58:49.080015100+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.8179, RT=0.930"}
+{"timestamp":"2026-02-26T21:58:49.080783+00:00","level":"INFO","component":"memory","message":"Vectorized recall success: sim=0.9723"}
+{"timestamp":"2026-02-26T21:58:49.081276900+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1578)"}
+{"timestamp":"2026-02-26T21:58:49.081764300+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:58:49.082292400+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143129079"}
+{"timestamp":"2026-02-26T21:58:50.088229400+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6985, RT=0.940"}
+{"timestamp":"2026-02-26T21:58:50.088882600+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5165)"}
+{"timestamp":"2026-02-26T21:58:50.089153800+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:58:50.089751900+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143130088"}
+{"timestamp":"2026-02-26T21:58:51.096113100+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6958, RT=0.950"}
+{"timestamp":"2026-02-26T21:58:51.096713100+00:00","level":"INFO","component":"memory","message":"Vectorized recall success: sim=0.9552"}
+{"timestamp":"2026-02-26T21:58:51.097246600+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1588)"}
+{"timestamp":"2026-02-26T21:58:51.097477300+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:58:51.097993900+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143131095"}
+{"timestamp":"2026-02-26T21:58:52.104554800+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6856, RT=0.960"}
+{"timestamp":"2026-02-26T21:58:52.105347400+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.4977)"}
+{"timestamp":"2026-02-26T21:58:52.105718900+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:58:52.106503800+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143132104"}
+{"timestamp":"2026-02-26T21:58:53.112486100+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.8254, RT=0.970"}
+{"timestamp":"2026-02-26T21:58:53.113327600+00:00","level":"INFO","component":"memory","message":"Vectorized recall success: sim=0.9973"}
+{"timestamp":"2026-02-26T21:58:53.113983300+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1270)"}
+{"timestamp":"2026-02-26T21:58:53.114478100+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:58:53.115174800+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143133112"}
+{"timestamp":"2026-02-26T21:58:54.121607600+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6278, RT=0.980"}
+{"timestamp":"2026-02-26T21:58:54.122303400+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5888)"}
+{"timestamp":"2026-02-26T21:58:54.122828500+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:58:54.123545300+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143134121"}
+{"timestamp":"2026-02-26T21:58:55.129876500+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.8034, RT=0.980"}
+{"timestamp":"2026-02-26T21:58:55.130804300+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5637)"}
+{"timestamp":"2026-02-26T21:58:55.131318900+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:58:55.132097500+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143135129"}
+{"timestamp":"2026-02-26T21:58:56.138578600+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7966, RT=0.980"}
+{"timestamp":"2026-02-26T21:58:56.139344800+00:00","level":"INFO","component":"memory","message":"Vectorized recall success: sim=0.9988"}
+{"timestamp":"2026-02-26T21:58:56.139867800+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1578)"}
+{"timestamp":"2026-02-26T21:58:56.140181100+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:58:56.140763700+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143136138"}
+{"timestamp":"2026-02-26T21:58:57.147379700+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.0572, RT=0.975"}
+{"timestamp":"2026-02-26T21:58:57.148046700+00:00","level":"INFO","component":"memory","message":"Vectorized recall success: sim=0.9992"}
+{"timestamp":"2026-02-26T21:58:57.148837100+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1578)"}
+{"timestamp":"2026-02-26T21:58:57.149264500+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:58:57.152060700+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143137147"}
+{"timestamp":"2026-02-26T21:58:58.158737400+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6916, RT=0.980"}
+{"timestamp":"2026-02-26T21:58:58.159421900+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5217)"}
+{"timestamp":"2026-02-26T21:58:58.159656900+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:58:58.160187600+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143138158"}
+{"timestamp":"2026-02-26T21:58:59.166585500+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6759, RT=0.980"}
+{"timestamp":"2026-02-26T21:58:59.167354400+00:00","level":"INFO","component":"memory","message":"Vectorized recall success: sim=0.9980"}
+{"timestamp":"2026-02-26T21:58:59.167900+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1339)"}
+{"timestamp":"2026-02-26T21:58:59.168762+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:58:59.169918300+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143139166"}
+{"timestamp":"2026-02-26T21:59:00.176270700+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6596, RT=0.980"}
+{"timestamp":"2026-02-26T21:59:00.177003700+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.6632)"}
+{"timestamp":"2026-02-26T21:59:00.177446+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T21:59:00.178229500+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143140176"}
+{"timestamp":"2026-02-26T21:59:00.178611700+00:00","level":"INFO","component":"system","message":"Agent gracefully shut down."}
+{"timestamp":"2026-02-26T22:11:14.627666+00:00","level":"INFO","component":"system","message":"Agent initialized with secure Rust core."}
+{"timestamp":"2026-02-26T22:11:14.670347500+00:00","level":"INFO","component":"system","message":"Cognitive stack (Layers 1-6) online."}
+{"timestamp":"2026-02-26T22:11:16.005925100+00:00","level":"CRITICAL","component":"protection","message":"Integrity violation detected for key: tick_0_feat_hash"}
+{"timestamp":"2026-02-26T22:11:16.006660400+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.6812)"}
+{"timestamp":"2026-02-26T22:11:16.006959500+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T22:11:16.007623500+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143876005"}
+{"timestamp":"2026-02-26T22:11:17.013334500+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7812, RT=0.860"}
+{"timestamp":"2026-02-26T22:11:17.014017300+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5415)"}
+{"timestamp":"2026-02-26T22:11:17.014353300+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T22:11:17.014891900+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143877013"}
+{"timestamp":"2026-02-26T22:11:18.075012200+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7949, RT=0.870"}
+{"timestamp":"2026-02-26T22:11:18.124752600+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.4977)"}
+{"timestamp":"2026-02-26T22:11:18.125275+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T22:11:18.126401100+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143878074"}
+{"timestamp":"2026-02-26T22:11:19.132848800+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.5424, RT=0.880"}
+{"timestamp":"2026-02-26T22:11:19.133545700+00:00","level":"INFO","component":"memory","message":"Vectorized recall success: sim=0.9264"}
+{"timestamp":"2026-02-26T22:11:19.134061700+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1578)"}
+{"timestamp":"2026-02-26T22:11:19.134369500+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T22:11:19.135136700+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143879132"}
+{"timestamp":"2026-02-26T22:11:20.140678100+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.5250, RT=0.890"}
+{"timestamp":"2026-02-26T22:11:20.141243400+00:00","level":"INFO","component":"memory","message":"Vectorized recall success: sim=0.9311"}
+{"timestamp":"2026-02-26T22:11:20.141687+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1209)"}
+{"timestamp":"2026-02-26T22:11:20.142125100+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T22:11:20.144306200+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143880140"}
+{"timestamp":"2026-02-26T22:11:21.166471400+00:00","level":"INFO","component":"analytics","message":"Trend detected: V-Grad=-0.67, A-Grad=0.00"}
+{"timestamp":"2026-02-26T22:11:21.166874600+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6931, RT=0.900"}
+{"timestamp":"2026-02-26T22:11:21.167276700+00:00","level":"INFO","component":"memory","message":"Vectorized recall success: sim=0.9360"}
+{"timestamp":"2026-02-26T22:11:21.167876300+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1532)"}
+{"timestamp":"2026-02-26T22:11:21.168175+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T22:11:21.168758600+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143881150"}
+{"timestamp":"2026-02-26T22:11:22.174577600+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7557, RT=0.910"}
+{"timestamp":"2026-02-26T22:11:22.175265500+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.6805)"}
+{"timestamp":"2026-02-26T22:11:22.175593+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T22:11:22.176160+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143882174"}
+{"timestamp":"2026-02-26T22:11:23.183223900+00:00","level":"INFO","component":"analytics","message":"Trend detected: V-Grad=0.73, A-Grad=0.00"}
+{"timestamp":"2026-02-26T22:11:23.183854+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7577, RT=0.920"}
+{"timestamp":"2026-02-26T22:11:23.184431100+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5618)"}
+{"timestamp":"2026-02-26T22:11:23.184640500+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T22:11:23.185407900+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143883183"}
+{"timestamp":"2026-02-26T22:11:24.190972800+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7547, RT=0.930"}
+{"timestamp":"2026-02-26T22:11:24.191621600+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5041)"}
+{"timestamp":"2026-02-26T22:11:24.192009200+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T22:11:24.192664300+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143884190"}
+{"timestamp":"2026-02-26T22:11:25.199520900+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.5808, RT=0.940"}
+{"timestamp":"2026-02-26T22:11:25.200209300+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5231)"}
+{"timestamp":"2026-02-26T22:11:25.200592700+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T22:11:25.201298100+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143885199"}
+{"timestamp":"2026-02-26T22:11:26.206989+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.5135, RT=0.950"}
+{"timestamp":"2026-02-26T22:11:26.207873200+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5064)"}
+{"timestamp":"2026-02-26T22:11:26.208241+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T22:11:26.208866800+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143886206"}
+{"timestamp":"2026-02-26T22:11:27.214520300+00:00","level":"INFO","component":"analytics","message":"Trend detected: V-Grad=-0.70, A-Grad=0.00"}
+{"timestamp":"2026-02-26T22:11:27.215101600+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.5761, RT=0.960"}
+{"timestamp":"2026-02-26T22:11:27.215605800+00:00","level":"INFO","component":"memory","message":"Vectorized recall success: sim=0.9730"}
+{"timestamp":"2026-02-26T22:11:27.216179+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1446)"}
+{"timestamp":"2026-02-26T22:11:27.216606300+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T22:11:27.217444900+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143887214"}
+{"timestamp":"2026-02-26T22:11:28.224025800+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.8090, RT=0.970"}
+{"timestamp":"2026-02-26T22:11:28.224950+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.6014)"}
+{"timestamp":"2026-02-26T22:11:28.225307500+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T22:11:28.225951100+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143888223"}
+{"timestamp":"2026-02-26T22:11:29.232370500+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6688, RT=0.980"}
+{"timestamp":"2026-02-26T22:11:29.233332100+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5377)"}
+{"timestamp":"2026-02-26T22:11:29.233727700+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T22:11:29.234400600+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143889231"}
+{"timestamp":"2026-02-26T22:11:30.242362500+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6881, RT=0.980"}
+{"timestamp":"2026-02-26T22:11:30.243268700+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5275)"}
+{"timestamp":"2026-02-26T22:11:30.243782600+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T22:11:30.244509100+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143890242"}
+{"timestamp":"2026-02-26T22:11:31.250125600+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7286, RT=0.980"}
+{"timestamp":"2026-02-26T22:11:31.250817700+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5408)"}
+{"timestamp":"2026-02-26T22:11:31.251342600+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T22:11:31.251925800+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143891249"}
+{"timestamp":"2026-02-26T22:11:32.258664800+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6234, RT=0.980"}
+{"timestamp":"2026-02-26T22:11:32.259510900+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.5305)"}
+{"timestamp":"2026-02-26T22:11:32.259830300+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T22:11:32.260474200+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143892258"}
+{"timestamp":"2026-02-26T22:11:33.266549900+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6131, RT=0.980"}
+{"timestamp":"2026-02-26T22:11:33.267297800+00:00","level":"INFO","component":"memory","message":"Vectorized recall success: sim=0.9991"}
+{"timestamp":"2026-02-26T22:11:33.267752200+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 2.1578)"}
+{"timestamp":"2026-02-26T22:11:33.267996600+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T22:11:33.268745500+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143893266"}
+{"timestamp":"2026-02-26T22:11:34.275490100+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.6540, RT=0.980"}
+{"timestamp":"2026-02-26T22:11:34.276402900+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.6109)"}
+{"timestamp":"2026-02-26T22:11:34.276788300+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T22:11:34.277479100+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143894275"}
+{"timestamp":"2026-02-26T22:11:35.283671800+00:00","level":"INFO","component":"meta","message":"Adjusted parameters: error=0.7784, RT=0.980"}
+{"timestamp":"2026-02-26T22:11:35.284362600+00:00","level":"INFO","component":"scenario","message":"Optimal Path: Homeostasis (Value: 1.4783)"}
+{"timestamp":"2026-02-26T22:11:35.284708900+00:00","level":"INFO","component":"decision","message":"Executive Command: STABILIZE"}
+{"timestamp":"2026-02-26T22:11:35.285361900+00:00","level":"DEBUG","component":"memory","message":"Persisted memory entry: mem_1772143895283"}
+{"timestamp":"2026-02-26T22:11:35.285617+00:00","level":"INFO","component":"system","message":"Agent gracefully shut down."}
