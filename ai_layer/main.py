@@ -19,6 +19,7 @@ from meta import MetaCognitiveModule
 from analytics import PredictiveAnalyzer
 from protection import ProtectionModule
 from decision import DecisionModule
+from linguistics import LinguisticsModule
 
 class PerceptionState:
     def __init__(self, vision_feat, audio_feat):
@@ -61,15 +62,18 @@ def main():
     predictor = PredictiveAnalyzer(logger)
     protector = ProtectionModule(storage, logger)
     decider = DecisionModule(logger)
+    linguist = LinguisticsModule(logger)
 
     print("Starting perception modules...")
     vision.start()
     audio.start()
 
     if logger:
-        logger.log("INFO", "system", "Cognitive stack (Layers 1-6) online.")
+        logger.log("INFO", "system", "Cognitive stack (Layers 1-7) online.")
+        linguist.speak("System initialized. All cognitive layers operational.")
     else:
         print("[MOCK SECURE LOG]: INFO - system - Modules started.")
+        linguist.speak("Cognitive system online in simulation mode.")
 
     try:
         # Full 6-Layer Cognitive Loop
@@ -139,7 +143,9 @@ def main():
                 print(f"  > Executive: {command} ({decider.get_action_description()})")
                 
                 if (i+1) % 5 == 0:
-                    print(f"  >>> Reflect: {meta.get_reflection()} | Health: {posture}")
+                    reflection = meta.get_reflection()
+                    print(f"  >>> Reflect: {reflection} | Health: {posture}")
+                    linguist.speak(f"Status update: {reflection}")
                 
                 # Update memory
                 memory.add_perception(p_state)

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+ai_layer/tts_cache/
+rust_core/target/
+rust_core/target_final/
+rust_core/target_v5/
+.venv/
+env/
+venv/
+*.log
